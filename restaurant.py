@@ -1,5 +1,5 @@
 total = 0
-total_item = 0
+total_item = []
 
 while True:
     print("\n----- CUISINE MENU -----")
@@ -18,11 +18,12 @@ while True:
 
         item = int(input("Select items"))
         qty = int(input("Enter Quantity"))
-        total_item.append(item)
 
         if item == 1:
+            total_item.append("Dhokla")
             total += 20 * qty 
         else :
+            total_item.append("Thepla")
             total += 50 * qty
     elif choice == 2:
         print("\nMexican Menu")
@@ -31,11 +32,12 @@ while True:
 
         item = int(input("Select Item: "))
         qty = int(input("Enter Quantity: "))
-        total_item.append(item)
 
         if item == 1 :
+            total_item.append("Tacos")
             total += 70 * qty 
         else :
+            total_item.append("Burrito")
             total += 90 * qty
     elif choice == 3:
         print("\nChinese Menu")
@@ -44,11 +46,12 @@ while True:
 
         item = int(input("Select Item: "))
         qty = int(input("Enter Quantity: "))
-        total_item.append(item)
 
         if item == 1:
+            total_item.append("Chinese Bhel")
             total += 50 * qty
         elif item == 2:
+            total_item.append("Noodles")
             total += 40 * qty
 
     elif choice == 4:
@@ -58,11 +61,12 @@ while True:
 
         item = int(input("Select Item: "))
         qty = int(input("Enter Quantity: "))
-        total_item.append(item)
 
         if item == 1:
+            total_item.append("Punjabi Chole")
             total += 60 * qty
         elif item == 2:
+            total_item.append("Punjabi Paneer")
             total += 30 * qty
 
     elif choice == 5:
@@ -71,8 +75,8 @@ while True:
     else :
         print("Invalid choice")
 
-print("Items:",total_item)
-print("Total Bill Amount ->",total)
+print("\nSelected Items:", total_item)
+print("Total Bill Amount ->", total)
 print("Thank you 😊")
 
 
